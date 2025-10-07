@@ -1,0 +1,1 @@
+# Ignore output folder with images\noutput/\n# Jupyter checkpoints\n.ipynb_checkpoints/\n# Python cache\n__pycache__/\n*.py[cod]\n# VSCode settings\n.vscode/\n# MacOS\n.DS_Store\n# Notebook checkpoint files\n*.ipynb_checkpoints
